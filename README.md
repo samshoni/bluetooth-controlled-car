@@ -1,84 +1,50 @@
-# 🤖 Self-Balancing Robot using PID Controller
+# Bluetooth Controlled Car 🚗📱  
 
-A two-wheeled **self-balancing robot** implemented with **Arduino Mega, MPU6050 IMU, L298N motor driver, and PID control**.  
-The robot maintains its balance by continuously reading tilt angle data from the MPU6050 and adjusting the motor speeds using a tuned **PID controller**.
-
----
-
-## ✨ Features
-- 🚀 Real-time balancing using **PID control**
-- 📡 MPU6050 for accurate tilt measurement
-- ⚡ Arduino Mega + L298N motor driver
-- 🔋 Battery powered (Li-ion)
-- 🖥️ Serial Monitor feedback for debugging
-- 📷 Photos of actual build included
+An **Arduino-based Bluetooth controlled car** built using **Arduino Mega, HC-05 Bluetooth module, L298 motor driver, and BO motors**.  
+The car can move **forward, backward, left, right, and make smooth turns** via commands sent from an Android smartphone app over Bluetooth.  
 
 ---
 
-## 🛠️ Components Used
-- Arduino Mega
-- MPU6050 (Gyroscope + Accelerometer)
-- L298N Motor Driver
-- 2 × BO Motors (150 RPM)
-- Li-ion Battery Pack
-- Chassis, wheels, jumper wires
+## 🔧 Features  
+- Wireless control using **HC-05 Bluetooth module**  
+- Supports **Forward, Backward, Left, Right, Stop** commands  
+- Combination moves (e.g., Forward + Left) for smooth turning  
+- Motor control via **L298 dual H-bridge driver**  
+- Powered by a 12V battery with Arduino regulation  
+- Modular and beginner-friendly Arduino code  
 
 ---
 
-## ⚙️ How It Works
-1. MPU6050 measures the **tilt angle** of the robot.  
-2. Arduino calculates the **error** between current angle and setpoint.  
-3. A **PID controller** adjusts motor speed and direction.  
-4. Robot maintains balance dynamically.
+## 🛠️ Hardware Components  
+- Arduino Mega 2560  
+- HC-05 Bluetooth Module  
+- L298 Motor Driver Module  
+- 2 × BO Motors with wheels  
+- 12V Li-ion Battery  
+- Car Chassis  
+- Jumper wires & Breadboard  
+- 2.2kΩ resistor (for Bluetooth RX voltage divider)  
 
 ---
 
-## 📊 PID Control Equation
-\[
-Output = Kp \times error + Ki \times \int error \, dt + Kd \times \frac{d(error)}{dt}
-\]
+## 📲 Software & Control  
+- Programmed in **Arduino IDE**  
+- Controlled via **Bluetooth RC Controller** app (Android)  
+- Default baud rate: **9600**  
+- Pairing password: **1234** or **0000**  
 
 ---
 
-## 📸 Photos
+## ⚡ Circuit Diagram  
+(Insert your wiring diagram here once you upload it)  
+Example folder structure:  
 
-| Full Robot | Circuit Wiring | Demo |
-|------------|----------------|------|
-| ![Robot](photos/robot_full.jpg) | ![Wiring](photos/circuit_wiring.jpg) | ![Demo](photos/balancing_demo.gif) |
+
 
 ---
 
-## 🚀 Getting Started
-1. Clone the repo:
+## 🚀 How to Run  
+1. Clone this repository:  
    ```bash
-   git clone https://github.com/samshoni/Self-Balancing-Robot-PID-Controller.git
-Open Self-Balancing-Robot-PID-Controller.ino in Arduino IDE.
-
-Install the required library:
-
-MPU6050_tockn
-
-Upload to Arduino Mega.
-
-Power with Li-ion battery pack and test balancing.
-
-📹 Demo Video
-(Add YouTube link if you upload a video demo!)
-
-👨‍💻 Author
-Sam Shoni Zacharia
-
-GitHub | LinkedIn
-
-yaml
-Copy code
-
----
-
-## 🔄 3. Update Repo with Photos + README
-Run these commands after editing README and adding images:
-
-```bash
-git add .
-git commit -m "Added project photos and updated README with details"
-git push
+   git clone https://github.com/<your-username>/bluetooth-controlled-car.git
+   cd bluetooth-controlled-car
