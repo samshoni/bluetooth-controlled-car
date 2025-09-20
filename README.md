@@ -36,12 +36,8 @@ The car can move **forward, backward, left, right, and make smooth turns** via c
 ---
 
 ## ⚡ Circuit Diagram  
-(Insert your wiring diagram here once you upload it)  
-Example folder structure:  
-
-
-
----
+in photos folder
+ 
 
 ## 🚀 How to Run  
 1. Clone this repository:  
